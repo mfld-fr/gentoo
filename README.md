@@ -1,3 +1,7 @@
+## DEPRECIATION NOTICE
+
+**The `cnijfilter` packages provided in this overlay are now obsolete**. They compile with many warnings, and fail silently on a modern Gentoo since 2026. Please use the Gutenprint driver instead : it works with CUPS 2.4.19, Gutenprint 5.3.5, `LPR/LPD` as network protocol, `lpd://<printer address>/passthru` as connexion, and `Canon iP7200 series` as model.
+
 ## WHAT'S THAT?
 
 This is my `mfld` Gentoo overlay.
